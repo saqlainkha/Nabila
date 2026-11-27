@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "background": "#fbf9f6",
+          "tertiary-fixed-dim": "#cfc5b4",
+          "secondary-fixed-dim": "#cac6c4",
+          "surface-container-low": "#f5f3f0",
+          "surface-bright": "#fbf9f6",
+          "inverse-surface": "#30312f",
+          "inverse-primary": "#e0c298",
+          "surface-dim": "#dbdad7",
+          "on-tertiary-fixed": "#201b10",
+          "secondary": "#605e5c",
+          "primary-fixed": "#fedeb2",
+          "secondary-fixed": "#e6e2df",
+          "on-tertiary-container": "#464032",
+          "primary": "#725b38",
+          "primary-fixed-dim": "#e0c298",
+          "tertiary-fixed": "#ece1cf",
+          "on-secondary-container": "#666462",
+          "on-surface-variant": "#4d463c",
+          "error-container": "#ffdad6",
+          "on-error": "#ffffff",
+          "on-error-container": "#93000a",
+          "surface-tint": "#725b38",
+          "on-background": "#1b1c1a",
+          "surface-container-lowest": "#ffffff",
+          "tertiary": "#655e4f",
+          "primary-container": "#c5a880",
+          "tertiary-container": "#b4ab9a",
+          "secondary-container": "#e6e2df",
+          "surface-container": "#efeeeb",
+          "outline": "#7f766a",
+          "on-secondary": "#ffffff",
+          "on-surface": "#1b1c1a",
+          "error": "#ba1a1a",
+          "on-tertiary": "#ffffff",
+          "on-primary-container": "#513d1d",
+          "surface-container-highest": "#e4e2df",
+          "on-primary-fixed": "#281800",
+          "surface-variant": "#e4e2df",
+          "inverse-on-surface": "#f2f0ed",
+          "outline-variant": "#d1c5b8",
+          "surface": "#fbf9f6",
+          "on-primary": "#ffffff",
+          "on-secondary-fixed-variant": "#484645",
+          "on-secondary-fixed": "#1c1b1a",
+          "on-primary-fixed-variant": "#584323",
+          "on-tertiary-fixed-variant": "#4c4639",
+          "surface-container-high": "#eae8e5"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "margin": "4rem",
+          "space-xl": "4rem",
+          "margin-mobile": "1.25rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem",
+          "space-lg": "2rem",
+          "space-2xl": "6rem",
+          "gutter": "2rem",
+          "space-xs": "0.25rem",
+          "gutter-mobile": "1rem"
+        },
+        "fontFamily": {
+          "body-md": ["Plus Jakarta Sans"],
+          "display-hero-mobile": ["Playfair Display"],
+          "headline-lg": ["Playfair Display"],
+          "headline-md": ["Playfair Display"],
+          "label-lg": ["Plus Jakarta Sans"],
+          "label-caps": ["Plus Jakarta Sans"],
+          "headline-sm": ["Playfair Display"],
+          "body-xl": ["Plus Jakarta Sans"],
+          "label-md": ["Plus Jakarta Sans"],
+          "headline-lg-mobile": ["Playfair Display"],
+          "display-hero": ["Playfair Display"],
+          "body-sm": ["Plus Jakarta Sans"]
+        },
+        "fontSize": {
+          "body-md": ["1rem", {"lineHeight": "1.75rem", "fontWeight": "400"}],
+          "display-hero-mobile": ["2.75rem", {"lineHeight": "3.25rem", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+          "headline-lg": ["3.5rem", {"lineHeight": "4rem", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+          "headline-md": ["2.25rem", {"lineHeight": "2.75rem", "fontWeight": "500"}],
+          "label-lg": ["0.875rem", {"lineHeight": "1.25rem", "letterSpacing": "0.08em", "fontWeight": "600"}],
+          "label-caps": ["0.6875rem", {"lineHeight": "0.875rem", "letterSpacing": "0.16em", "fontWeight": "700"}],
+          "headline-sm": ["1.5rem", {"lineHeight": "2rem", "fontWeight": "500"}],
+          "body-xl": ["1.25rem", {"lineHeight": "2rem", "fontWeight": "300"}],
+          "label-md": ["0.75rem", {"lineHeight": "1rem", "letterSpacing": "0.12em", "fontWeight": "600"}],
+          "headline-lg-mobile": ["2rem", {"lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "400"}],
+          "display-hero": ["5rem", {"lineHeight": "5.5rem", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+          "body-sm": ["0.875rem", {"lineHeight": "1.5rem", "fontWeight": "400"}]
+        }
+      }
+    }
+  }</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300"><div class="w-full bg-surface-container-high/90 backdrop-blur-md text-on-surface py-2 px-margin-mobile md:px-margin text-center tracking-[0.18em] uppercase font-label-caps text-label-caps border-b border-outline-variant/30 flex items-center justify-center gap-space-sm"><span class="material-symbols-outlined text-[13px] text-primary">workspace_premium</span><span>Complimentary White Glove Delivery &amp; Bespoke In-Home Assembly on All Bedroom Suites | Discover The 2025 Atelier Collection</span></div><div class="w-full bg-surface/85 backdrop-blur-xl shadow-[0_1px_12px_rgba(27,28,26,0.04)] border-b border-outline-variant/20"><div class="h-20 max-w-[1600px] mx-auto px-margin-mobile md:px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><a class="flex items-center gap-3 transition-opacity hover:opacity-90" data-path="home" href="#"><img alt="Aura Suite Luxury Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCe-PH-aL6WUKN6r3r6Bkx2isHF-TBO7qa3BEwNaZJS_PPzWqBj72YsmksxlIZUsALoW2zDVbZy8OkDPVRdxYuQvtD4F89QNf9E2IqmuWRBVZvL_3jlYTEcc63rKV3Zgyiy_RSPkU3y7eD45aZRhjJwAm08Q_IFY9ZjzRzjAWXaitBP57q0Pd6sVL7szaIW_oyG6J80kRqaqFUUOrypE471_S7pELgYfH8FQ63GCzK3-A"/><div class="flex flex-col"><span class="font-headline-sm text-[1.125rem] tracking-[0.14em] uppercase text-on-surface leading-tight font-semibold">Aura Suite</span><span class="font-label-caps text-[0.55rem] tracking-[0.26em] uppercase text-primary leading-none">Maison de Luxe</span></div></a></div><nav class="hidden xl:flex items-center gap-space-md lg:gap-space-lg" data-active-classes="text-primary font-semibold"><a aria-current="page" class="uppercase tracking-[0.14em] transition-colors py-2 text-primary font-semibold" data-path="home" href="#">Home</a><a class="font-label-md text-label-md uppercase tracking-[0.14em] text-on-surface-variant hover:text-primary transition-colors py-2" data-path="collections" href="#">Collections</a><a class="font-label-md text-label-md uppercase tracking-[0.14em] text-on-surface-variant hover:text-primary transition-colors py-2" data-path="bedroom-sets" href="#">Bedroom Sets</a><a class="font-label-md text-label-md uppercase tracking-[0.14em] text-on-surface-variant hover:text-primary transition-colors py-2" data-path="beds" href="#">Beds</a><a class="font-label-md text-label-md uppercase tracking-[0.14em] text-on-surface-variant hover:text-primary transition-colors py-2" data-path="wardrobes" href="#">Wardrobes</a><a class="font-label-md text-label-md uppercase tracking-[0.14em] text-on-surface-variant hover:text-primary transition-colors py-2" data-path="bedside-tables" href="#">Bedside Tables</a><a class="font-label-md text-label-md uppercase tracking-[0.14em] text-on-surface-variant hover:text-primary transition-colors py-2" data-path="about-us" href="#">About Us</a><a class="font-label-md text-label-md uppercase tracking-[0.14em] text-on-surface-variant hover:text-primary transition-colors py-2" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-sm md:gap-space-md"><div class="hidden sm:flex items-center gap-1 font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-on-surface cursor-pointer py-1.5 px-2 rounded-DEFAULT transition-colors"><span class="text-[10px] text-primary">●</span><span>USD $</span><span class="material-symbols-outlined text-[14px]">expand_more</span></div><button aria-label="Search Archive" class="p-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all rounded-full" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><button aria-label="Curated Wishlist" class="relative p-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all rounded-full" type="button"><span class="material-symbols-outlined text-[20px]">favorite</span><span class="absolute top-1 right-1 h-4 w-4 rounded-full bg-primary text-on-primary font-label-caps text-[9px] flex items-center justify-center leading-none ring-2 ring-surface">2</span></button><button aria-label="Private Shopping Cart" class="relative p-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all rounded-full" type="button"><span class="material-symbols-outlined text-[20px]">shopping_bag</span><span class="absolute top-1 right-1 h-4 w-4 rounded-full bg-on-surface text-surface font-label-caps text-[9px] flex items-center justify-center leading-none ring-2 ring-surface">1</span></button><div class="h-5 w-[1px] bg-outline-variant/40 hidden sm:block"></div><a class="flex items-center gap-2 pl-1 pr-1.5 py-1 rounded-full hover:bg-surface-container transition-all" data-path="concierge" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYTYEGoA1RZtVA7MCuP40sxjDwSCONQ4MsuEdpdZEWHSAmOgQ9o_egYUoY6wTegMBZ9rkj1kGLDtjKP4_zq55PjQ2Vdf5Cw2rYMWjNmGVA7BFkCmHIcUVOADvT5TkdhEbOzavwTqB9-JOpu0S0qjHiwsfqkrdX_1lsz8GrPbv003JBg4cgJ7Gq3W-jKuAtiht3VMpstKbCG23SQG9t5iLorxTJr9U-gjcn80TE1Ap4"/><span class="hidden 2xl:inline-block font-label-md text-label-md text-on-surface tracking-wider uppercase">Concierge</span></a><button aria-label="Toggle Mobile Navigation" class="xl:hidden p-2 text-on-surface-variant hover:text-on-surface" type="button"><span class="material-symbols-outlined text-[22px]">menu</span></button></div></div></div></header><main class="flex-1 w-full bg-surface text-on-surface pt-[7.25rem]"><div class="flex flex-col w-full">
+<!-- HERO SECTION -->
+<section class="relative w-full min-h-[92vh] flex items-center overflow-hidden -mt-[7.25rem] pt-[7.25rem]">
+<!-- Background Image with Scrim -->
+<div class="absolute inset-0 z-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy')">
+<div class="absolute inset-0 bg-gradient-to-r from-on-background/80 via-on-background/40 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-black/30"></div>
+</div>
+<!-- Hero Content Overlay -->
+<div class="relative z-10 max-w-[1600px] w-full mx-auto px-margin-mobile md:px-margin py-space-xl md:py-space-2xl flex flex-col justify-center">
+<div class="max-w-2xl text-on-primary">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-highest/20 backdrop-blur-md border-0 mb-6">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-fixed"></span>
+<span class="font-label-caps text-label-caps tracking-[0.22em] text-primary-fixed uppercase">The 2025 Atelier Bedroom Collection</span>
+</div>
+<h1 class="font-display-hero text-headline-lg md:text-display-hero leading-[1.08] text-surface mb-6 drop-shadow-sm font-normal">
+          Elevate Your Bedroom. <br/><span class="italic font-normal text-primary-fixed">Redefine Luxury.</span>
+</h1>
+<p class="font-body-xl text-body-xl text-surface-container-high/90 max-w-xl font-light mb-10 leading-relaxed">
+          Discover timeless elegance and exceptional comfort with our handcrafted nocturnal architecture, tailored for the world's most distinguished private residences.
+        </p>
+<div class="flex flex-wrap items-center gap-4 mb-14">
+<a class="px-8 py-4 bg-primary text-on-primary font-label-lg text-label-lg tracking-wider uppercase transition-all duration-300 hover:bg-primary-container hover:text-on-primary-container shadow-xl flex items-center gap-3" href="#featured-collection">
+<span>Explore Collection</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<button class="px-8 py-4 bg-surface/20 hover:bg-surface/35 text-surface font-label-lg text-label-lg tracking-wider uppercase backdrop-blur-md transition-all duration-300 shadow-lg" onclick="toggleQuickView('bellagio')">
+            Shop Signature Suite
+          </button>
+</div>
+<!-- Pillar Badges -->
+<div class="grid grid-cols-3 gap-6 pt-6 border-t border-surface-container-highest/20">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-[0.16em]">Provenance</span>
+<span class="font-body-sm text-body-sm text-surface font-light mt-0.5">Handcrafted in Brianza, Italy</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-[0.16em]">Noble Finishes</span>
+<span class="font-body-sm text-body-sm text-surface font-light mt-0.5">Solid Walnut &amp; Bouclé</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-[0.16em]">Concierge</span>
+<span class="font-body-sm text-body-sm text-surface font-light mt-0.5">White-Glove Assembly</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- QUICK STATS & BRAND VALUES TICKER -->
+<section class="w-full bg-surface-container-low py-6 shadow-sm">
+<div class="max-w-[1600px] mx-auto px-margin-mobile md:px-margin">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 lg:gap-12">
+<div class="flex items-center gap-3.5">
+<div class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-primary shadow-sm flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">forest</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">100% Sustainable</span>
+<span class="font-body-sm text-[0.8125rem] text-on-surface-variant">FSC Certified European Timber</span>
+</div>
+</div>
+<div class="flex items-center gap-3.5">
+<div class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-primary shadow-sm flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">room_service</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">White-Glove Service</span>
+<span class="font-body-sm text-[0.8125rem] text-on-surface-variant">Direct In-Room Delivery &amp; Setup</span>
+</div>
+</div>
+<div class="flex items-center gap-3.5">
+<div class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-primary shadow-sm flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">10-Year Guarantee</span>
+<span class="font-body-sm text-[0.8125rem] text-on-surface-variant">Master Artisan Warranty</span>
+</div>
+</div>
+<div class="flex items-center gap-3.5">
+<div class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-primary shadow-sm flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">texture</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Bespoke Swatches</span>
+<span class="font-body-sm text-[0.8125rem] text-on-surface-variant">Complimentary Fabric Kit</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SHOP BY CATEGORY SECTION -->
+<section class="w-full py-space-2xl bg-surface">
+<div class="max-w-[1600px] mx-auto px-margin-mobile md:px-margin">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase block mb-2">Curated Sanctuaries</span>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-normal">Shop by Category</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-xl font-light">Every element is meticulously engineered for restorative nocturnal rest and architectural harmony.</p>
+</div>
+<!-- Filter Pill Tabs -->
+<div class="flex items-center gap-2 overflow-x-auto pb-2 md:pb-0" id="categoryFilterContainer">
+<button class="category-pill active px-4 py-2 bg-on-surface text-surface text-label-md font-label-md uppercase tracking-wider rounded-DEFAULT whitespace-nowrap transition-colors" onclick="filterCategory('all', this)">All Suites</button>
+<button class="category-pill px-4 py-2 bg-surface-container text-on-surface-variant hover:text-on-surface text-label-md font-label-md uppercase tracking-wider rounded-DEFAULT whitespace-nowrap transition-colors" onclick="filterCategory('beds', this)">Beds</button>
+<button class="category-pill px-4 py-2 bg-surface-container text-on-surface-variant hover:text-on-surface text-label-md font-label-md uppercase tracking-wider rounded-DEFAULT whitespace-nowrap transition-colors" onclick="filterCategory('sets', this)">Bedroom Sets</button>
+<button class="category-pill px-4 py-2 bg-surface-container text-on-surface-variant hover:text-on-surface text-label-md font-label-md uppercase tracking-wider rounded-DEFAULT whitespace-nowrap transition-colors" onclick="filterCategory('wardrobes', this)">Wardrobes</button>
+<button class="category-pill px-4 py-2 bg-surface-container text-on-surface-variant hover:text-on-surface text-label-md font-label-md uppercase tracking-wider rounded-DEFAULT whitespace-nowrap transition-colors" onclick="filterCategory('nightstands', this)">Nightstands</button>
+</div>
+</div>
+<!-- Categories Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Category 1: Luxury Beds -->
+<div class="group relative h-[480px] bg-surface-container overflow-hidden shadow-sm transition-all duration-700 hover:shadow-xl" data-category-item="beds">
+<img alt="Bespoke Beds" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpe9IHVOHN_AeL5WsxteAna0kp6Xp7zNZwof0uDnLvUGQ-293eCitz9nVkLYJ4h-AA-VlrRIj9kwj8Grb5JyKBpbhxlIYKivc-NPkg-Nt3V_zgryotBM8mwzhZqMtbc9MQXAsGRLVfnoLembGWvk0Ks2yjAmWQ0z6cqTe42cTF6I14gyM9S47Wi4P5h8MNyxwceV3gH4eyEbhKSD7QSu1DnzlJNxWOyRvpEQM0peCt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/85 via-on-background/25 to-transparent"></div>
+<div class="absolute top-6 left-6">
+<span class="px-3 py-1 bg-surface/90 backdrop-blur-md text-on-surface font-label-caps text-label-caps tracking-widest uppercase">28 Models</span>
+</div>
+<div class="absolute bottom-6 left-6 right-6 flex items-end justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-[0.16em]">Sculptural Sleep</span>
+<h3 class="font-headline-md text-headline-sm text-surface font-normal mt-1">Luxury Beds</h3>
+<p class="font-body-sm text-body-sm text-surface/80 font-light mt-1 max-w-xs">Fluted velvet, channel bouclé, and floating solid oak plinths.</p>
+</div>
+<a class="w-12 h-12 rounded-full bg-surface text-on-surface flex items-center justify-center transform translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300" href="#featured-collection">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Category 2: Bedroom Sets -->
+<div class="group relative h-[480px] bg-surface-container overflow-hidden shadow-sm transition-all duration-700 hover:shadow-xl" data-category-item="sets">
+<img alt="Bedroom Sets" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/85 via-on-background/25 to-transparent"></div>
+<div class="absolute top-6 left-6">
+<span class="px-3 py-1 bg-surface/90 backdrop-blur-md text-on-surface font-label-caps text-label-caps tracking-widest uppercase">Curated Suites</span>
+</div>
+<div class="absolute bottom-6 left-6 right-6 flex items-end justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-[0.16em]">Complete Sanctuaries</span>
+<h3 class="font-headline-md text-headline-sm text-surface font-normal mt-1">Bedroom Sets</h3>
+<p class="font-body-sm text-body-sm text-surface/80 font-light mt-1 max-w-xs">Harmonious suites including beds, floating cantilever drawers, and benches.</p>
+</div>
+<a class="w-12 h-12 rounded-full bg-surface text-on-surface flex items-center justify-center transform translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300" href="#featured-collection">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Category 3: Wardrobes -->
+<div class="group relative h-[480px] bg-surface-container overflow-hidden shadow-sm transition-all duration-700 hover:shadow-xl" data-category-item="wardrobes">
+<img alt="Walk-In Wardrobes" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7tLStk6Wu7-U0_9UDrm40-c-FtkCH84lunAux1XRzKIdl6eG2RM8tABBibakYPMFYcZYiPRendUs2t4IIQMbkSPh3oIgZQWviAGwb9n_cACQT6yIX1coo7Uhe7pqdwFA9RycutxBYi5trx058tAPOi7fbeHGSw0oXyQEDNOamV74pd9ouZDD9ZNv4uFYkcsaKZgtZt9eNUmYrr5QeQSyZ9XVWeh0nW3MDp8EZ_HiF"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/85 via-on-background/25 to-transparent"></div>
+<div class="absolute top-6 left-6">
+<span class="px-3 py-1 bg-surface/90 backdrop-blur-md text-on-surface font-label-caps text-label-caps tracking-widest uppercase">Modular Systems</span>
+</div>
+<div class="absolute bottom-6 left-6 right-6 flex items-end justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-[0.16em]">Bespoke Joinery</span>
+<h3 class="font-headline-md text-headline-sm text-surface font-normal mt-1">Wardrobes &amp; Armoires</h3>
+<p class="font-body-sm text-body-sm text-surface/80 font-light mt-1 max-w-xs">Bronze-framed smoked glass, motion-lit channels, and saddle leather storage.</p>
+</div>
+<a class="w-12 h-12 rounded-full bg-surface text-on-surface flex items-center justify-center transform translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300" href="#featured-collection">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Category 4: Bedside Tables -->
+<div class="group relative h-[480px] bg-surface-container overflow-hidden shadow-sm transition-all duration-700 hover:shadow-xl" data-category-item="nightstands">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Minimalist luxury floating bedside table crafted from fluted Canaletto walnut and honed travertine stone top, with soft atmospheric lighting, designer brass carafe, and soft architectural shadows in a high-end luxury bedroom." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvrGqzGzhFxW8TIOhKptuGOuMLx3JgCIIT7fUx9zdW9YAq0deg011FrVHWFP4qBiAnqMExFlIfqSfoi98rNBzCrDEGxMcx1_CeEohjsiLs1t61fScPCv7geFIkK1Nls-pbK9HVp0t82ZPqn7f1So3_MrzOPGUSarfithQekYo93IYqdi4Olm_d9ikxin4MGenCFq4Po_2VRqGSj4tc4LNPTkDMwy0m_B8s1wcmMTlp"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/85 via-on-background/25 to-transparent"></div>
+<div class="absolute top-6 left-6">
+<span class="px-3 py-1 bg-surface/90 backdrop-blur-md text-on-surface font-label-caps text-label-caps tracking-widest uppercase">Artisanal Units</span>
+</div>
+<div class="absolute bottom-6 left-6 right-6 flex items-end justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-[0.16em]">Tactile Accents</span>
+<h3 class="font-headline-md text-headline-sm text-surface font-normal mt-1">Bedside Tables</h3>
+<p class="font-body-sm text-body-sm text-surface/80 font-light mt-1 max-w-xs">Fluted travertine stone pedestals and integrated wireless charging consoles.</p>
+</div>
+<a class="w-12 h-12 rounded-full bg-surface text-on-surface flex items-center justify-center transform translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300" href="#featured-collection">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Category 5: Dressing Consoles -->
+<div class="group relative h-[480px] bg-surface-container overflow-hidden shadow-sm transition-all duration-700 hover:shadow-xl" data-category-item="wardrobes">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Ultra-luxury vanity dressing table with brushed brass mirror, concealed jewelry drawer with velvet dividers, illuminated perimeter glow, and a sculptural bouclé ottoman stool in an elegant master suite." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoZZ_LSuM5Usk8TCfhSmqh9Uo_ul89_vWfEhx6WbwGAiG7OOhSu61DgUEqTQn7pqcUUUfTNfQZu_ByUfEGW7PDyV5DXZRsinX-2RNaCzT8jAnh5UscP-meR2KfJfPDEvqyMAdF2GVGVUuB140Dz2Wa8CAkqfgzdzT1ooflDlvMyAoAu_9OLDcOUs7sc1z63N1fTeDiQjjm48P9r4B-ZBYMwrAM-KC4Ex0BcZ16VAy4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/85 via-on-background/25 to-transparent"></div>
+<div class="absolute top-6 left-6">
+<span class="px-3 py-1 bg-surface/90 backdrop-blur-md text-on-surface font-label-caps text-label-caps tracking-widest uppercase">Atelier Vanities</span>
+</div>
+<div class="absolute bottom-6 left-6 right-6 flex items-end justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-[0.16em]">Private Vanity</span>
+<h3 class="font-headline-md text-headline-sm text-surface font-normal mt-1">Dressing Consoles</h3>
+<p class="font-body-sm text-body-sm text-surface/80 font-light mt-1 max-w-xs">Sculptural silhouettes paired with brushed champagne brass pivot mirrors.</p>
+</div>
+<a class="w-12 h-12 rounded-full bg-surface text-on-surface flex items-center justify-center transform translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300" href="#featured-collection">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Category 6: Natural Mattresses -->
+<div class="group relative h-[480px] bg-surface-container overflow-hidden shadow-sm transition-all duration-700 hover:shadow-xl" data-category-item="beds">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Macro photography of hand-tufted organic cashmere and silk mattress surface with wool rosette tufting, soft warm ambient lighting, showing intricate woven damask fabric texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVUARsRhjtXwpolSsmsKjhVJ-kbwuhJYDCUbUuYvFabzbT4MxRQHR7h8xB2CMou17qcCqiPKAObHNTKf4fdJMvYA23_Ywceg6dfwcxbB7IOVPvVJDPgFukQrmw-lfX2yXca7OUoOHN13pt3r8dzqAPBtYeKSOBZ73LGzwmfxgeHGqcR85O3IysE1eXqWhKIm4gfJL49TNBbD_4JCZnuOwEmV1SzQAHq7HtK-48hTEJ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/85 via-on-background/25 to-transparent"></div>
+<div class="absolute top-6 left-6">
+<span class="px-3 py-1 bg-surface/90 backdrop-blur-md text-on-surface font-label-caps text-label-caps tracking-widest uppercase">Nocturnal Science</span>
+</div>
+<div class="absolute bottom-6 left-6 right-6 flex items-end justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-[0.16em]">Organic Anatomy</span>
+<h3 class="font-headline-md text-headline-sm text-surface font-normal mt-1">Artisan Mattresses</h3>
+<p class="font-body-sm text-body-sm text-surface/80 font-light mt-1 max-w-xs">Hand-nested pocket springs, Mongolian cashmere, and all-natural Talalay latex.</p>
+</div>
+<a class="w-12 h-12 rounded-full bg-surface text-on-surface flex items-center justify-center transform translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300" href="#featured-collection">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FEATURED PRODUCTS E-COMMERCE GRID -->
+<section class="w-full py-space-2xl bg-surface-container-low" id="featured-collection">
+<div class="max-w-[1600px] mx-auto px-margin-mobile md:px-margin">
+<!-- Section Title & Meta Bar -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase block mb-1">Maison Portfolio</span>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-normal">Featured Atelier Works</h2>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Showing 4 of 32 masterpieces</span>
+<a class="font-label-md text-label-md uppercase tracking-[0.14em] text-primary hover:text-on-surface flex items-center gap-1.5 transition-colors" href="#">
+<span>View Full Archive</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+</div>
+<!-- Product Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Product 1: The Bellagio -->
+<div class="group bg-surface flex flex-col justify-between overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+<div class="relative w-full aspect-[4/5] bg-surface-container overflow-hidden">
+<img alt="The Bellagio Suite" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy"/>
+<!-- Badges -->
+<div class="absolute top-4 left-4 flex flex-col gap-1.5 z-10">
+<span class="px-2.5 py-1 bg-surface/95 backdrop-blur-md text-on-surface font-label-caps text-label-caps tracking-wider uppercase">Signature Suite</span>
+<span class="px-2.5 py-1 bg-primary text-on-primary font-label-caps text-label-caps tracking-wider uppercase">In Stock</span>
+</div>
+<!-- Wishlist Heart Button -->
+<button aria-label="Save to Wishlist" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface/90 backdrop-blur-md text-on-surface hover:text-primary flex items-center justify-center transition-all z-10 shadow-sm" onclick="toggleWishlist(this)">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<!-- Quick View Overlay Action -->
+<div class="absolute bottom-4 inset-x-4 flex items-center gap-2 transform translate-y-12 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300 z-10">
+<button class="flex-1 py-3 bg-surface/95 backdrop-blur-md text-on-surface font-label-md text-label-md uppercase tracking-wider hover:bg-surface text-center shadow-lg transition-colors" onclick="toggleQuickView('bellagio')">
+                Quick View
+              </button>
+<button aria-label="Add to Suite" class="w-12 h-12 bg-on-surface text-surface flex items-center justify-center hover:bg-primary transition-colors shadow-lg" onclick="addToCart('The Bellagio King Suite', 4850, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy')">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Details -->
+<div class="p-6 flex flex-col flex-1 justify-between">
+<div>
+<div class="flex items-center gap-1 text-primary mb-2">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-[0.75rem] text-on-surface-variant ml-1.5">5.0 (42 reviews)</span>
+</div>
+<h3 class="font-headline-sm text-[1.25rem] text-on-surface font-medium leading-snug">The Bellagio Fluted Suite</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light mt-1">Bouclé Headboard, Oiled Walnut &amp; Floating Plinth</p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container-high flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Starting Atelier</span>
+<span class="font-headline-sm text-[1.25rem] text-on-surface font-medium">$4,850</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">King • Cal King</span>
+</div>
+</div>
+</div>
+<!-- Product 2: Ravello Linen Bed -->
+<div class="group bg-surface flex flex-col justify-between overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+<div class="relative w-full aspect-[4/5] bg-surface-container overflow-hidden">
+<img alt="Ravello Linen Bed" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpe9IHVOHN_AeL5WsxteAna0kp6Xp7zNZwof0uDnLvUGQ-293eCitz9nVkLYJ4h-AA-VlrRIj9kwj8Grb5JyKBpbhxlIYKivc-NPkg-Nt3V_zgryotBM8mwzhZqMtbc9MQXAsGRLVfnoLembGWvk0Ks2yjAmWQ0z6cqTe42cTF6I14gyM9S47Wi4P5h8MNyxwceV3gH4eyEbhKSD7QSu1DnzlJNxWOyRvpEQM0peCt"/>
+<div class="absolute top-4 left-4 flex flex-col gap-1.5 z-10">
+<span class="px-2.5 py-1 bg-surface/95 backdrop-blur-md text-on-surface font-label-caps text-label-caps tracking-wider uppercase">Best Seller</span>
+</div>
+<button aria-label="Save to Wishlist" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface/90 backdrop-blur-md text-on-surface hover:text-primary flex items-center justify-center transition-all z-10 shadow-sm" onclick="toggleWishlist(this)">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute bottom-4 inset-x-4 flex items-center gap-2 transform translate-y-12 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300 z-10">
+<button class="flex-1 py-3 bg-surface/95 backdrop-blur-md text-on-surface font-label-md text-label-md uppercase tracking-wider hover:bg-surface text-center shadow-lg transition-colors" onclick="toggleQuickView('ravello')">
+                Quick View
+              </button>
+<button aria-label="Add to Suite" class="w-12 h-12 bg-on-surface text-surface flex items-center justify-center hover:bg-primary transition-colors shadow-lg" onclick="addToCart('Ravello Linen Upholstered Bedstead', 3900, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBpe9IHVOHN_AeL5WsxteAna0kp6Xp7zNZwof0uDnLvUGQ-293eCitz9nVkLYJ4h-AA-VlrRIj9kwj8Grb5JyKBpbhxlIYKivc-NPkg-Nt3V_zgryotBM8mwzhZqMtbc9MQXAsGRLVfnoLembGWvk0Ks2yjAmWQ0z6cqTe42cTF6I14gyM9S47Wi4P5h8MNyxwceV3gH4eyEbhKSD7QSu1DnzlJNxWOyRvpEQM0peCt')">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between">
+<div>
+<div class="flex items-center gap-1 text-primary mb-2">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-[0.75rem] text-on-surface-variant ml-1.5">4.9 (68 reviews)</span>
+</div>
+<h3 class="font-headline-sm text-[1.25rem] text-on-surface font-medium leading-snug">Ravello Channel Bedstead</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light mt-1">Curved Wingback &amp; Natural Belgian Linen</p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container-high flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Starting Atelier</span>
+<span class="font-headline-sm text-[1.25rem] text-on-surface font-medium">$3,900</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">Custom Depth</span>
+</div>
+</div>
+</div>
+<!-- Product 3: Monaco Smoked Glass Wardrobe -->
+<div class="group bg-surface flex flex-col justify-between overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+<div class="relative w-full aspect-[4/5] bg-surface-container overflow-hidden">
+<img alt="Monaco Smoked Glass Armoire" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7tLStk6Wu7-U0_9UDrm40-c-FtkCH84lunAux1XRzKIdl6eG2RM8tABBibakYPMFYcZYiPRendUs2t4IIQMbkSPh3oIgZQWviAGwb9n_cACQT6yIX1coo7Uhe7pqdwFA9RycutxBYi5trx058tAPOi7fbeHGSw0oXyQEDNOamV74pd9ouZDD9ZNv4uFYkcsaKZgtZt9eNUmYrr5QeQSyZ9XVWeh0nW3MDp8EZ_HiF"/>
+<div class="absolute top-4 left-4 flex flex-col gap-1.5 z-10">
+<span class="px-2.5 py-1 bg-surface/95 backdrop-blur-md text-on-surface font-label-caps text-label-caps tracking-wider uppercase">Architectural</span>
+</div>
+<button aria-label="Save to Wishlist" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface/90 backdrop-blur-md text-on-surface hover:text-primary flex items-center justify-center transition-all z-10 shadow-sm" onclick="toggleWishlist(this)">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute bottom-4 inset-x-4 flex items-center gap-2 transform translate-y-12 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300 z-10">
+<button class="flex-1 py-3 bg-surface/95 backdrop-blur-md text-on-surface font-label-md text-label-md uppercase tracking-wider hover:bg-surface text-center shadow-lg transition-colors" onclick="toggleQuickView('monaco')">
+                Quick View
+              </button>
+<button aria-label="Add to Suite" class="w-12 h-12 bg-on-surface text-surface flex items-center justify-center hover:bg-primary transition-colors shadow-lg" onclick="addToCart('Monaco Smoked Glass Armoire', 6200, 'https://lh3.googleusercontent.com/aida-public/AB6AXuA7tLStk6Wu7-U0_9UDrm40-c-FtkCH84lunAux1XRzKIdl6eG2RM8tABBibakYPMFYcZYiPRendUs2t4IIQMbkSPh3oIgZQWviAGwb9n_cACQT6yIX1coo7Uhe7pqdwFA9RycutxBYi5trx058tAPOi7fbeHGSw0oXyQEDNOamV74pd9ouZDD9ZNv4uFYkcsaKZgtZt9eNUmYrr5QeQSyZ9XVWeh0nW3MDp8EZ_HiF')">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between">
+<div>
+<div class="flex items-center gap-1 text-primary mb-2">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-[0.75rem] text-on-surface-variant ml-1.5">5.0 (19 reviews)</span>
+</div>
+<h3 class="font-headline-sm text-[1.25rem] text-on-surface font-medium leading-snug">Monaco Smoked Armoire</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light mt-1">Bronze Aluminum &amp; Concealed Warm LED Bars</p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container-high flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Starting Atelier</span>
+<span class="font-headline-sm text-[1.25rem] text-on-surface font-medium">$6,200</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">Modular Spec</span>
+</div>
+</div>
+</div>
+<!-- Product 4: Como Nightstand -->
+<div class="group bg-surface flex flex-col justify-between overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+<div class="relative w-full aspect-[4/5] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="High-end studio product photo of a cantilevered floating bedside nightstand made from American walnut and cream travertine top, with soft atmospheric shadow against neutral plaster wall." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs5NC1097nDCtHJJhlE5FNjPstTCezAHhRjoEeGuStzX02sP-6Zg_J2lWuOqQe305gVApY0xrw3b1Y4g5NHQKegRGf-U0I_Silw3q8c7dVabAByZVgf1S0A1f2U7FVW7iSq_zYDPrDy-0Pr-sPA1v3Y7DX7JVJ9iHyxBCXM5pZ-77vYTfwl2c_w5KGEBOwsJ_0eNKFZ_E78pAqxYkH0GA7qmdpEHZMHpg3klXEGAiz"/>
+<div class="absolute top-4 left-4 flex flex-col gap-1.5 z-10">
+<span class="px-2.5 py-1 bg-surface/95 backdrop-blur-md text-on-surface font-label-caps text-label-caps tracking-wider uppercase">Pair Set Available</span>
+</div>
+<button aria-label="Save to Wishlist" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface/90 backdrop-blur-md text-on-surface hover:text-primary flex items-center justify-center transition-all z-10 shadow-sm" onclick="toggleWishlist(this)">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute bottom-4 inset-x-4 flex items-center gap-2 transform translate-y-12 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300 z-10">
+<button class="flex-1 py-3 bg-surface/95 backdrop-blur-md text-on-surface font-label-md text-label-md uppercase tracking-wider hover:bg-surface text-center shadow-lg transition-colors" onclick="toggleQuickView('como')">
+                Quick View
+              </button>
+<button aria-label="Add to Suite" class="w-12 h-12 bg-on-surface text-surface flex items-center justify-center hover:bg-primary transition-colors shadow-lg" onclick="addToCart('Como Walnut Floating Nightstand', 1450, 'placeholder')">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between">
+<div>
+<div class="flex items-center gap-1 text-primary mb-2">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-[0.75rem] text-on-surface-variant ml-1.5">4.8 (31 reviews)</span>
+</div>
+<h3 class="font-headline-sm text-[1.25rem] text-on-surface font-medium leading-snug">Como Cantilever Stand</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light mt-1">Fluted Walnut Drawer &amp; Honed Travertine</p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container-high flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Per Unit</span>
+<span class="font-headline-sm text-[1.25rem] text-on-surface font-medium">$1,450</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">Wall Anchor</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- LUXURY EDITORIAL BANNER -->
+<section class="relative w-full py-space-2xl bg-inverse-surface overflow-hidden text-surface">
+<div class="absolute inset-0 z-0 opacity-40 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-inverse-surface via-inverse-surface/90 to-inverse-surface/60"></div>
+<div class="relative z-10 max-w-[1600px] mx-auto px-margin-mobile md:px-margin grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-8">
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-[0.24em] block mb-3">Spatial Poetics &amp; Serenity</span>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg font-normal text-surface leading-tight mb-6">
+          Experience the Art of <br/><span class="italic text-primary-fixed">Luxury Living</span>
+</h2>
+<p class="font-body-xl text-body-xl text-surface-container-highest/90 max-w-2xl font-light leading-relaxed mb-8">
+          Immerse yourself in sensory quietude. Our master bedroom suites fuse architectural discipline with tactile upholstery, concealed joinery, and ambient illumination to cultivate a restorative private world.
+        </p>
+<div class="flex flex-wrap items-center gap-4">
+<a class="px-8 py-4 bg-primary text-on-primary font-label-lg text-label-lg tracking-wider uppercase transition-all duration-300 hover:bg-primary-container hover:text-on-primary-container shadow-xl" href="#featured-collection">
+            Explore Curated Suites
+          </a>
+<button class="px-8 py-4 bg-transparent border-0 text-surface hover:text-primary-fixed font-label-lg text-label-lg tracking-wider uppercase transition-colors flex items-center gap-2" onclick="requestSwatchModal()">
+<span class="material-symbols-outlined text-[18px]">palette</span>
+<span>Request Swatch Atelier Kit</span>
+</button>
+</div>
+</div>
+<div class="lg:col-span-4 bg-surface/10 backdrop-blur-xl p-8 rounded-DEFAULT shadow-2xl">
+<h4 class="font-headline-sm text-headline-sm text-surface font-medium mb-3">Private Atelier Advisory</h4>
+<p class="font-body-sm text-body-sm text-surface-container-high/80 mb-6 font-light leading-relaxed">
+          Collaborate with our in-house Milanese spatial designers for customized headboard dimensions, fabric COM (Customer's Own Material), and architectural integration.
+        </p>
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-full bg-primary/30 flex items-center justify-center text-primary-fixed">
+<span class="material-symbols-outlined text-[24px]">architecture</span>
+</div>
+<div>
+<span class="font-label-lg text-label-lg text-surface block">Bespoke Scaled CAD</span>
+<span class="font-body-sm text-[0.8125rem] text-surface-container-high/70">Delivered within 48 business hours</span>
+</div>
+</div>
+<button class="w-full py-3.5 bg-surface text-on-surface font-label-md text-label-md uppercase tracking-wider text-center hover:bg-primary-fixed transition-colors" onclick="openConsultationDrawer()">
+          Book Private Session
+        </button>
+</div>
+</div>
+</section>
+<!-- INTERACTIVE BEST SELLERS SPOTLIGHT WITH MATERIAL SELECTOR -->
+<section class="w-full py-space-2xl bg-surface">
+<div class="max-w-[1600px] mx-auto px-margin-mobile md:px-margin">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase block mb-2">Curator's Spotlight</span>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-normal">Iconic Designs Favored by Master Architects</h2>
+<div class="w-12 h-[2px] bg-primary mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Spotlight Card 1 -->
+<div class="bg-surface-container-low p-8 shadow-sm flex flex-col justify-between" id="spotlightCard1">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container mb-6 overflow-hidden">
+<img alt="The Bellagio Suite Spotlight" class="w-full h-full object-cover transition-opacity duration-300" id="spotlightImg1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy"/>
+</div>
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest block mb-1">Architecture Edition</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-medium">The Bellagio Platform Bed</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light mt-2 mb-6">
+              Equipped with integrated dual cantilevered floating drawers, under-bed low ambient LED warmth, and padded wrap-around acoustic wings.
+            </p>
+<!-- Dynamic Finish Swatches -->
+<div class="mb-6">
+<span class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider block mb-3">Selected Finish: <strong class="text-primary font-semibold" id="finishLabel1">Ivory Bouclé</strong></span>
+<div class="flex items-center gap-3">
+<button class="w-8 h-8 rounded-full bg-[#EAE6DF] shadow-md transition-all scale-110 ring-2 ring-primary ring-offset-2" onclick="changeFinish(1, 'Ivory Bouclé', 4850, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy', this)" title="Ivory Bouclé"></button>
+<button class="w-8 h-8 rounded-full bg-[#BBA487] shadow-sm transition-all hover:scale-105" onclick="changeFinish(1, 'Camel Velvet', 5100, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBpe9IHVOHN_AeL5WsxteAna0kp6Xp7zNZwof0uDnLvUGQ-293eCitz9nVkLYJ4h-AA-VlrRIj9kwj8Grb5JyKBpbhxlIYKivc-NPkg-Nt3V_zgryotBM8mwzhZqMtbc9MQXAsGRLVfnoLembGWvk0Ks2yjAmWQ0z6cqTe42cTF6I14gyM9S47Wi4P5h8MNyxwceV3gH4eyEbhKSD7QSu1DnzlJNxWOyRvpEQM0peCt', this)" title="Camel Velvet"></button>
+<button class="w-8 h-8 rounded-full bg-[#3B342C] shadow-sm transition-all hover:scale-105" onclick="changeFinish(1, 'Espresso Cashmere', 5450, 'https://lh3.googleusercontent.com/aida-public/AB6AXuA7tLStk6Wu7-U0_9UDrm40-c-FtkCH84lunAux1XRzKIdl6eG2RM8tABBibakYPMFYcZYiPRendUs2t4IIQMbkSPh3oIgZQWviAGwb9n_cACQT6yIX1coo7Uhe7pqdwFA9RycutxBYi5trx058tAPOi7fbeHGSw0oXyQEDNOamV74pd9ouZDD9ZNv4uFYkcsaKZgtZt9eNUmYrr5QeQSyZ9XVWeh0nW3MDp8EZ_HiF', this)" title="Espresso Cashmere"></button>
+</div>
+</div>
+</div>
+<div class="pt-6 border-t border-surface-container flex items-center justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider block">Atelier Configured</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium" id="priceLabel1">$4,850</span>
+</div>
+<button class="px-5 py-3 bg-on-surface text-surface hover:bg-primary font-label-md text-label-md uppercase tracking-wider transition-colors" onclick="addToCart('The Bellagio Platform Bed', 4850, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy')">
+              Add to Suite
+            </button>
+</div>
+</div>
+<!-- Spotlight Card 2 -->
+<div class="bg-surface-container-low p-8 shadow-sm flex flex-col justify-between" id="spotlightCard2">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container mb-6 overflow-hidden">
+<img alt="Ravello Headboard" class="w-full h-full object-cover transition-opacity duration-300" id="spotlightImg2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpe9IHVOHN_AeL5WsxteAna0kp6Xp7zNZwof0uDnLvUGQ-293eCitz9nVkLYJ4h-AA-VlrRIj9kwj8Grb5JyKBpbhxlIYKivc-NPkg-Nt3V_zgryotBM8mwzhZqMtbc9MQXAsGRLVfnoLembGWvk0Ks2yjAmWQ0z6cqTe42cTF6I14gyM9S47Wi4P5h8MNyxwceV3gH4eyEbhKSD7QSu1DnzlJNxWOyRvpEQM0peCt"/>
+</div>
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest block mb-1">Couture Edition</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-medium">Ravello Channel Headboard</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light mt-2 mb-6">
+              Vertical channel upholstery flanked by brushed dark bronze architectural frame caps and dual reading sconce mounting points.
+            </p>
+<div class="mb-6">
+<span class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider block mb-3">Selected Finish: <strong class="text-primary font-semibold" id="finishLabel2">Tuscan Oatmeal Linen</strong></span>
+<div class="flex items-center gap-3">
+<button class="w-8 h-8 rounded-full bg-[#D1C6B4] shadow-md transition-all scale-110 ring-2 ring-primary ring-offset-2" onclick="changeFinish(2, 'Tuscan Oatmeal Linen', 3900, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBpe9IHVOHN_AeL5WsxteAna0kp6Xp7zNZwof0uDnLvUGQ-293eCitz9nVkLYJ4h-AA-VlrRIj9kwj8Grb5JyKBpbhxlIYKivc-NPkg-Nt3V_zgryotBM8mwzhZqMtbc9MQXAsGRLVfnoLembGWvk0Ks2yjAmWQ0z6cqTe42cTF6I14gyM9S47Wi4P5h8MNyxwceV3gH4eyEbhKSD7QSu1DnzlJNxWOyRvpEQM0peCt', this)" title="Tuscan Oatmeal Linen"></button>
+<button class="w-8 h-8 rounded-full bg-[#F3EFE9] shadow-sm transition-all hover:scale-105" onclick="changeFinish(2, 'Raw Ecru Bouclé', 4150, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy', this)" title="Raw Ecru Bouclé"></button>
+<button class="w-8 h-8 rounded-full bg-[#825C43] shadow-sm transition-all hover:scale-105" onclick="changeFinish(2, 'Sienna Suede', 4500, 'https://lh3.googleusercontent.com/aida-public/AB6AXuA7tLStk6Wu7-U0_9UDrm40-c-FtkCH84lunAux1XRzKIdl6eG2RM8tABBibakYPMFYcZYiPRendUs2t4IIQMbkSPh3oIgZQWviAGwb9n_cACQT6yIX1coo7Uhe7pqdwFA9RycutxBYi5trx058tAPOi7fbeHGSw0oXyQEDNOamV74pd9ouZDD9ZNv4uFYkcsaKZgtZt9eNUmYrr5QeQSyZ9XVWeh0nW3MDp8EZ_HiF', this)" title="Sienna Suede"></button>
+</div>
+</div>
+</div>
+<div class="pt-6 border-t border-surface-container flex items-center justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider block">Atelier Configured</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium" id="priceLabel2">$3,900</span>
+</div>
+<button class="px-5 py-3 bg-on-surface text-surface hover:bg-primary font-label-md text-label-md uppercase tracking-wider transition-colors" onclick="addToCart('Ravello Channel Headboard', 3900, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBpe9IHVOHN_AeL5WsxteAna0kp6Xp7zNZwof0uDnLvUGQ-293eCitz9nVkLYJ4h-AA-VlrRIj9kwj8Grb5JyKBpbhxlIYKivc-NPkg-Nt3V_zgryotBM8mwzhZqMtbc9MQXAsGRLVfnoLembGWvk0Ks2yjAmWQ0z6cqTe42cTF6I14gyM9S47Wi4P5h8MNyxwceV3gH4eyEbhKSD7QSu1DnzlJNxWOyRvpEQM0peCt')">
+              Add to Suite
+            </button>
+</div>
+</div>
+<!-- Spotlight Card 3 -->
+<div class="bg-surface-container-low p-8 shadow-sm flex flex-col justify-between" id="spotlightCard3">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container mb-6 overflow-hidden">
+<img alt="Monaco Armoire System" class="w-full h-full object-cover transition-opacity duration-300" id="spotlightImg3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7tLStk6Wu7-U0_9UDrm40-c-FtkCH84lunAux1XRzKIdl6eG2RM8tABBibakYPMFYcZYiPRendUs2t4IIQMbkSPh3oIgZQWviAGwb9n_cACQT6yIX1coo7Uhe7pqdwFA9RycutxBYi5trx058tAPOi7fbeHGSw0oXyQEDNOamV74pd9ouZDD9ZNv4uFYkcsaKZgtZt9eNUmYrr5QeQSyZ9XVWeh0nW3MDp8EZ_HiF"/>
+</div>
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest block mb-1">System Joinery</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-medium">Monaco Walk-In Armoire</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light mt-2 mb-6">
+              Smoked bronze glass doors, integrated soft LED shelves, leather-wrapped valet trays, and customized shoe displays.
+            </p>
+<div class="mb-6">
+<span class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider block mb-3">Selected Finish: <strong class="text-primary font-semibold" id="finishLabel3">Smoked Bronze &amp; Oak</strong></span>
+<div class="flex items-center gap-3">
+<button class="w-8 h-8 rounded-full bg-[#413B35] shadow-md transition-all scale-110 ring-2 ring-primary ring-offset-2" onclick="changeFinish(3, 'Smoked Bronze &amp; Oak', 6200, 'https://lh3.googleusercontent.com/aida-public/AB6AXuA7tLStk6Wu7-U0_9UDrm40-c-FtkCH84lunAux1XRzKIdl6eG2RM8tABBibakYPMFYcZYiPRendUs2t4IIQMbkSPh3oIgZQWviAGwb9n_cACQT6yIX1coo7Uhe7pqdwFA9RycutxBYi5trx058tAPOi7fbeHGSw0oXyQEDNOamV74pd9ouZDD9ZNv4uFYkcsaKZgtZt9eNUmYrr5QeQSyZ9XVWeh0nW3MDp8EZ_HiF', this)" title="Smoked Bronze &amp; Oak"></button>
+<button class="w-8 h-8 rounded-full bg-[#C7BAA7] shadow-sm transition-all hover:scale-105" onclick="changeFinish(3, 'Brushed Champagne &amp; Ash', 6600, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy', this)" title="Brushed Champagne &amp; Ash"></button>
+<button class="w-8 h-8 rounded-full bg-[#201F1E] shadow-sm transition-all hover:scale-105" onclick="changeFinish(3, 'Charcoal Walnut', 6900, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBpe9IHVOHN_AeL5WsxteAna0kp6Xp7zNZwof0uDnLvUGQ-293eCitz9nVkLYJ4h-AA-VlrRIj9kwj8Grb5JyKBpbhxlIYKivc-NPkg-Nt3V_zgryotBM8mwzhZqMtbc9MQXAsGRLVfnoLembGWvk0Ks2yjAmWQ0z6cqTe42cTF6I14gyM9S47Wi4P5h8MNyxwceV3gH4eyEbhKSD7QSu1DnzlJNxWOyRvpEQM0peCt', this)" title="Charcoal Walnut"></button>
+</div>
+</div>
+</div>
+<div class="pt-6 border-t border-surface-container flex items-center justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider block">Atelier Configured</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium" id="priceLabel3">$6,200</span>
+</div>
+<button class="px-5 py-3 bg-on-surface text-surface hover:bg-primary font-label-md text-label-md uppercase tracking-wider transition-colors" onclick="addToCart('Monaco Walk-In Armoire', 6200, 'https://lh3.googleusercontent.com/aida-public/AB6AXuA7tLStk6Wu7-U0_9UDrm40-c-FtkCH84lunAux1XRzKIdl6eG2RM8tABBibakYPMFYcZYiPRendUs2t4IIQMbkSPh3oIgZQWviAGwb9n_cACQT6yIX1coo7Uhe7pqdwFA9RycutxBYi5trx058tAPOi7fbeHGSw0oXyQEDNOamV74pd9ouZDD9ZNv4uFYkcsaKZgtZt9eNUmYrr5QeQSyZ9XVWeh0nW3MDp8EZ_HiF')">
+              Add to Suite
+            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- WHY CHOOSE US / THE FOUR PILLARS OF CRAFTSMANSHIP -->
+<section class="w-full py-space-2xl bg-surface-container-low">
+<div class="max-w-[1600px] mx-auto px-margin-mobile md:px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-16">
+<div class="lg:col-span-5">
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase block mb-2">Uncompromising Mastery</span>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-normal">Artistry Preserved Across Generations</h2>
+</div>
+<div class="lg:col-span-7">
+<p class="font-body-xl text-body-xl text-on-surface-variant font-light leading-relaxed">
+            Our atelier honors centuries of Lombard woodcraft and precision joinery. We reject mass-production veneers, assembling exclusively from solid kiln-dried hardwoods, Italian nubuck, and precision cast metal hardware.
+          </p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Pillar 1 -->
+<div class="bg-surface p-8 shadow-sm flex flex-col justify-between">
+<div class="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-[28px]">handyman</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-[1.25rem] text-on-surface font-medium mb-3">Noble Provenance</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light leading-relaxed">
+              Every timber slab is dried for 18 months before CNC milling and artisan hand-scraping, ensuring lifetime stability without warping or cracking.
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container">
+<span class="font-label-caps text-[0.6875rem] text-primary tracking-widest uppercase">Solid Walnut • Travertine</span>
+</div>
+</div>
+<!-- Pillar 2 -->
+<div class="bg-surface p-8 shadow-sm flex flex-col justify-between">
+<div class="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-[28px]">airline_seat_individual_suite</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-[1.25rem] text-on-surface font-medium mb-3">Ergonomic Sleep Science</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light leading-relaxed">
+              Internal posture-aligning spring slat cassettes and high-density acoustic backing absorb nocturnal movement and minimize ambient bedroom echo.
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container">
+<span class="font-label-caps text-[0.6875rem] text-primary tracking-widest uppercase">Acoustic Decibel Reduction</span>
+</div>
+</div>
+<!-- Pillar 3 -->
+<div class="bg-surface p-8 shadow-sm flex flex-col justify-between">
+<div class="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-[28px]">verified_user</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-[1.25rem] text-on-surface font-medium mb-3">10-Year Atelier Warranty</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light leading-relaxed">
+              We stand behind every joint, rail, and upholstery seam with a 10-year structural warranty, supported by our global in-residence repair concierge.
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container">
+<span class="font-label-caps text-[0.6875rem] text-primary tracking-widest uppercase">Certified Authenticity Seal</span>
+</div>
+</div>
+<!-- Pillar 4 -->
+<div class="bg-surface p-8 shadow-sm flex flex-col justify-between">
+<div class="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-[28px]">local_shipping</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-[1.25rem] text-on-surface font-medium mb-3">White Glove Delivery</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light leading-relaxed">
+              Two-person specialized technicians coordinate delivery timing, unpack inside your room of choice, complete full assembly, and recycle all crate packaging.
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container">
+<span class="font-label-caps text-[0.6875rem] text-primary tracking-widest uppercase">Complimentary On All Suites</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- INTERIOR INSPIRATION GALLERY & SHOP THE LOOK -->
+<section class="w-full py-space-2xl bg-surface">
+<div class="max-w-[1600px] mx-auto px-margin-mobile md:px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase block mb-1">Architectural Lookbook</span>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-normal">Sanctuaries of Distinction</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md font-light">
+          Hover over illuminated hotspots to inspect curated finishes and items within actual architectural commissions.
+        </p>
+</div>
+<!-- Asymmetrical Editorial Collage -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<!-- Large Hero Card with Interactive Hotspots -->
+<div class="lg:col-span-8 relative min-h-[540px] bg-surface-container overflow-hidden shadow-lg group">
+<img alt="Alpine Penthouse Master Suite" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent"></div>
+<!-- Hotspot 1: Bed -->
+<div class="absolute top-[55%] left-[45%] z-20">
+<div class="relative group/spot">
+<button class="w-8 h-8 rounded-full bg-surface/90 backdrop-blur-md text-primary flex items-center justify-center shadow-lg transition-transform transform hover:scale-125 animate-pulse">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+</button>
+<!-- Tooltip Card -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 w-64 bg-surface p-4 shadow-2xl opacity-0 pointer-events-none group-hover/spot:opacity-100 group-hover/spot:pointer-events-auto transition-all duration-300">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-wider block">Featured Piece</span>
+<h4 class="font-headline-sm text-[1rem] text-on-surface font-medium">The Bellagio King Bed</h4>
+<p class="font-body-sm text-[0.75rem] text-on-surface-variant font-light mt-0.5">$4,850 • Warm Cream Bouclé</p>
+<button class="mt-2.5 w-full py-1.5 bg-on-surface text-surface font-label-caps text-label-caps uppercase tracking-wider hover:bg-primary transition-colors" onclick="addToCart('The Bellagio King Bed', 4850, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy')">
+                  Add to Cart
+                </button>
+</div>
+</div>
+</div>
+<!-- Hotspot 2: Floating Nightstand -->
+<div class="absolute top-[68%] left-[22%] z-20">
+<div class="relative group/spot">
+<button class="w-8 h-8 rounded-full bg-surface/90 backdrop-blur-md text-primary flex items-center justify-center shadow-lg transition-transform transform hover:scale-125 animate-pulse">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+</button>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 w-64 bg-surface p-4 shadow-2xl opacity-0 pointer-events-none group-hover/spot:opacity-100 group-hover/spot:pointer-events-auto transition-all duration-300">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-wider block">Featured Piece</span>
+<h4 class="font-headline-sm text-[1rem] text-on-surface font-medium">Como Cantilever Stand</h4>
+<p class="font-body-sm text-[0.75rem] text-on-surface-variant font-light mt-0.5">$1,450 • Canaletto Walnut</p>
+<button class="mt-2.5 w-full py-1.5 bg-on-surface text-surface font-label-caps text-label-caps uppercase tracking-wider hover:bg-primary transition-colors" onclick="addToCart('Como Cantilever Stand', 1450, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy')">
+                  Add to Cart
+                </button>
+</div>
+</div>
+</div>
+<div class="absolute bottom-6 left-6 text-surface">
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-widest">Commission 041</span>
+<h3 class="font-headline-md text-headline-sm text-surface font-normal mt-1">Alpine Minimalist Haven • St. Moritz</h3>
+</div>
+</div>
+<!-- Right Side Stacked Editorial Cards -->
+<div class="lg:col-span-4 flex flex-col gap-8">
+<div class="relative h-[256px] bg-surface-container overflow-hidden shadow-sm group">
+<img alt="Parisian Residence" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpe9IHVOHN_AeL5WsxteAna0kp6Xp7zNZwof0uDnLvUGQ-293eCitz9nVkLYJ4h-AA-VlrRIj9kwj8Grb5JyKBpbhxlIYKivc-NPkg-Nt3V_zgryotBM8mwzhZqMtbc9MQXAsGRLVfnoLembGWvk0Ks2yjAmWQ0z6cqTe42cTF6I14gyM9S47Wi4P5h8MNyxwceV3gH4eyEbhKSD7QSu1DnzlJNxWOyRvpEQM0peCt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-surface">
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-widest">Commission 038</span>
+<h4 class="font-headline-sm text-[1.125rem] font-normal">Parisian Haussmann Sanctuary</h4>
+</div>
+</div>
+<div class="relative h-[256px] bg-surface-container overflow-hidden shadow-sm group">
+<img alt="Milanese Wardrobe Suite" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7tLStk6Wu7-U0_9UDrm40-c-FtkCH84lunAux1XRzKIdl6eG2RM8tABBibakYPMFYcZYiPRendUs2t4IIQMbkSPh3oIgZQWviAGwb9n_cACQT6yIX1coo7Uhe7pqdwFA9RycutxBYi5trx058tAPOi7fbeHGSw0oXyQEDNOamV74pd9ouZDD9ZNv4uFYkcsaKZgtZt9eNUmYrr5QeQSyZ9XVWeh0nW3MDp8EZ_HiF"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-surface">
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-widest">Commission 052</span>
+<h4 class="font-headline-sm text-[1.125rem] font-normal">Milanese Glass Walk-In Wardrobe</h4>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- REVIEWS & ACCREDITATIONS -->
+<section class="w-full py-space-2xl bg-surface-container-low">
+<div class="max-w-[1600px] mx-auto px-margin-mobile md:px-margin">
+<!-- Press Quotes -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16 pb-12 border-b border-surface-container-high">
+<div class="text-center md:text-left">
+<span class="font-headline-sm text-[1.125rem] text-primary italic font-serif">"Architectural Digest"</span>
+<p class="font-body-md text-body-md text-on-surface mt-2 font-light">
+            "Aura Suite has dissolved the boundary between high-end architectural joinery and bedroom furniture."
+          </p>
+</div>
+<div class="text-center md:text-left">
+<span class="font-headline-sm text-[1.125rem] text-primary italic font-serif">"Elle Décor Italia"</span>
+<p class="font-body-md text-body-md text-on-surface mt-2 font-light">
+            "A masterclass in tactile luxury: generous bouclé proportions matched with sublime Italian timbercraft."
+          </p>
+</div>
+<div class="text-center md:text-left">
+<span class="font-headline-sm text-[1.125rem] text-primary italic font-serif">"Robb Report"</span>
+<p class="font-body-md text-body-md text-on-surface mt-2 font-light">
+            "The finest nocturnal investments in existence. White-glove assembly executed with clockwork precision."
+          </p>
+</div>
+</div>
+<!-- Client Testimonial Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-surface p-8 shadow-sm">
+<div class="flex items-center gap-1 text-primary mb-4">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-xl text-[1.125rem] text-on-surface font-light leading-relaxed mb-6 italic">
+            "Furnishing our Tribeca penthouse required bespoke proportions and exquisite materials. Aura Suite delivered the Bellagio bed and walnut cantilever nightstands flawlessly. The texture of the bouclé is second to none."
+          </p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center font-headline-sm text-sm text-primary font-medium">EV</div>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface block font-semibold">Elena Vance</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-light">Tribeca Loft, New York • Private Residence</span>
+</div>
+</div>
+</div>
+<div class="bg-surface p-8 shadow-sm">
+<div class="flex items-center gap-1 text-primary mb-4">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-xl text-[1.125rem] text-on-surface font-light leading-relaxed mb-6 italic">
+            "The Monaco Armoire transformed our dressing wing. The bronze glass reflects soft twilight while the interior illumination creates an evening gallery experience. Exemplary white-glove setup."
+          </p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center font-headline-sm text-sm text-primary font-medium">JM</div>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface block font-semibold">Julian Moreau</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-light">Cologny Lake Villa, Geneva • Architectural Project</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- NEWSLETTER / PRIVATE VIP ATELIER INVITATION -->
+<section class="w-full py-space-2xl bg-surface border-t border-surface-container-high">
+<div class="max-w-[1000px] mx-auto px-margin-mobile md:px-margin text-center">
+<span class="font-label-caps text-label-caps text-primary tracking-[0.24em] uppercase block mb-3">Maison Correspondence</span>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface font-normal mb-4">Stay Inspired. Stay Luxurious.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto font-light mb-8">
+        Receive confidential invitations to private salon showings, seasonal architectural lookbooks, and limited-edition bedroom suites.
+      </p>
+<form class="max-w-md mx-auto flex flex-col sm:flex-row gap-3" onsubmit="handleNewsletterSubmit(event)">
+<input class="flex-1 bg-surface-container px-4 py-3.5 font-body-sm text-body-sm text-on-surface placeholder:italic placeholder:text-outline outline-none focus:bg-surface-container-highest transition-colors" placeholder="Enter your email address" required="" type="email"/>
+<button class="px-6 py-3.5 bg-on-surface text-surface hover:bg-primary font-label-md text-label-md uppercase tracking-wider transition-colors whitespace-nowrap" type="submit">
+          Join Private Atelier
+        </button>
+</form>
+<p class="hidden text-primary font-label-caps text-label-caps tracking-widest mt-4 uppercase" id="newsletterSuccess">
+        Thank you. An invitation has been dispatched to your inbox.
+      </p>
+</div>
+</section>
+<!-- QUICK VIEW MODAL COMPONENT -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-on-surface/60 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300" id="quickViewModal">
+<div class="bg-surface max-w-4xl w-full p-6 md:p-10 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+<button aria-label="Close modal" class="absolute top-6 right-6 text-on-surface-variant hover:text-on-surface p-2" onclick="closeQuickView()">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="w-full aspect-square bg-surface-container overflow-hidden">
+<img alt="Product Preview" class="w-full h-full object-cover" id="qvImage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy"/>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-1" id="qvTag">Maison Collection</span>
+<h3 class="font-headline-md text-headline-sm md:text-headline-md text-on-surface font-normal mb-2" id="qvTitle">The Bellagio King Suite</h3>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold mb-4" id="qvPrice">$4,850</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light leading-relaxed mb-6" id="qvDescription">
+            Handcrafted architectural platform bed featuring wrapped acoustic bouclé headboard, dual integrated nightstands, and soft floating base geometry.
+          </p>
+<div class="mb-6">
+<span class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider block mb-2">Standard Dimensions</span>
+<div class="grid grid-cols-3 gap-2 text-center text-on-surface-variant font-body-sm text-xs bg-surface-container-low p-3 rounded-DEFAULT">
+<div><strong>Width:</strong> 86 in</div>
+<div><strong>Length:</strong> 92 in</div>
+<div><strong>Height:</strong> 54 in</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex-1 py-4 bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg uppercase tracking-wider transition-colors shadow-lg" id="qvAddToCartBtn" onclick="addModalItemToCart()">
+              Add to Suite Cart
+            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- SLIDE-OUT SHOPPING CART DRAWER -->
+<div class="fixed inset-y-0 right-0 z-50 w-full max-w-md bg-surface shadow-2xl transform translate-x-full transition-transform duration-500 flex flex-col" id="cartDrawer">
+<!-- Header -->
+<div class="p-6 bg-surface-container-low flex items-center justify-between border-b border-surface-container">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">shopping_bag</span>
+<h3 class="font-headline-sm text-[1.25rem] text-on-surface font-normal uppercase tracking-wider">Your Suite Cart</h3>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1" onclick="toggleCartDrawer()">
+<span class="material-symbols-outlined text-[22px]">close</span>
+</button>
+</div>
+<!-- Free Delivery Progress Tracker -->
+<div class="p-4 bg-surface-container-high/60">
+<div class="flex items-center justify-between text-on-surface-variant font-label-caps text-label-caps mb-1.5">
+<span class="text-primary font-semibold">Complimentary White-Glove Unlocked</span>
+<span>100%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-full"></div>
+</div>
+</div>
+<!-- Cart Item List -->
+<div class="flex-1 overflow-y-auto p-6 flex flex-col gap-6" id="cartItemList">
+<!-- Default Item in Cart -->
+<div class="flex gap-4 items-center pb-6 border-b border-surface-container cart-item" data-price="4850">
+<img alt="Cart Product" class="w-20 h-20 object-cover bg-surface-container flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy"/>
+<div class="flex-1">
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">The Bellagio King Suite</h4>
+<span class="font-body-sm text-[0.8125rem] text-on-surface-variant font-light block">Finish: Warm Bouclé</span>
+<span class="font-label-lg text-label-lg text-primary font-medium mt-1 block item-price">$4,850</span>
+</div>
+<button class="text-outline hover:text-error transition-colors p-1" onclick="removeCartItem(this)" title="Remove item">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+<!-- Cart Footer & Checkout -->
+<div class="p-6 bg-surface-container-low border-t border-surface-container flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface-variant uppercase tracking-wider">Estimated Subtotal</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold" id="cartSubtotal">$4,850</span>
+</div>
+<p class="font-body-sm text-[0.75rem] text-outline leading-tight">
+        Taxes and in-room white glove assembly verified at checkout. Complimentary delivery worldwide.
+      </p>
+<button class="w-full py-4 bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg uppercase tracking-wider transition-colors shadow-lg text-center" onclick="handleCheckout()">
+        Proceed to White-Glove Checkout
+      </button>
+</div>
+</div>
+<!-- FLOATING CART QUICK TOGGLE TRIGGER (Desktop Pill) -->
+<button class="fixed bottom-6 right-6 z-40 bg-on-surface text-surface shadow-2xl px-5 py-3 rounded-full flex items-center gap-3 hover:bg-primary transition-all duration-300 transform hover:scale-105" onclick="toggleCartDrawer()">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span class="font-label-md text-label-md uppercase tracking-wider">View Suite Cart</span>
+<span class="w-5 h-5 rounded-full bg-primary text-on-primary font-label-caps text-[10px] flex items-center justify-center font-bold" id="cartCounterBadge">1</span>
+</button>
+</div>
+<!-- INLINE CLIENT-SIDE INTERACTIVITY SCRIPT -->
+<script>
+  // Simple State Management
+  let cartCount = 1;
+  let cartTotal = 4850;
+
+  // Filter Categories on Homepage
+  function filterCategory(cat, btn) {
+    const pills = document.querySelectorAll('.category-pill');
+    pills.forEach(p => {
+      p.classList.remove('bg-on-surface', 'text-surface');
+      p.classList.add('bg-surface-container', 'text-on-surface-variant');
+    });
+    btn.classList.add('bg-on-surface', 'text-surface');
+    btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+
+    const items = document.querySelectorAll('[data-category-item]');
+    items.forEach(item => {
+      if (cat === 'all' || item.getAttribute('data-category-item') === cat) {
+        item.style.display = 'block';
+      } else {
+        item.style.display = 'none';
+      }
+    });
+  }
+
+  // Wishlist Toggle
+  function toggleWishlist(button) {
+    const icon = button.querySelector('.material-symbols-outlined');
+    if (icon.style.fontVariationSettings && icon.style.fontVariationSettings.includes("'FILL' 1")) {
+      icon.style.fontVariationSettings = "'FILL' 0";
+      button.classList.remove('text-primary');
+    } else {
+      icon.style.fontVariationSettings = "'FILL' 1";
+      button.classList.add('text-primary');
+    }
+  }
+
+  // Spotlight Product Finish Switcher
+  function changeFinish(cardId, finishName, price, imgSrc, btn) {
+    const parent = btn.parentElement;
+    parent.querySelectorAll('button').forEach(b => {
+      b.classList.remove('scale-110', 'ring-2', 'ring-primary', 'ring-offset-2');
+      b.classList.add('hover:scale-105');
+    });
+    btn.classList.add('scale-110', 'ring-2', 'ring-primary', 'ring-offset-2');
+
+    document.getElementById(`finishLabel${cardId}`).innerText = finishName;
+    document.getElementById(`priceLabel${cardId}`).innerText = `$${price.toLocaleString()}`;
+    const imgEl = document.getElementById(`spotlightImg${cardId}`);
+    if (imgEl && imgSrc !== 'placeholder') {
+      imgEl.src = imgSrc;
+    }
+  }
+
+  // Cart Drawer Toggle
+  function toggleCartDrawer() {
+    const drawer = document.getElementById('cartDrawer');
+    if (drawer.classList.contains('translate-x-full')) {
+      drawer.classList.remove('translate-x-full');
+    } else {
+      drawer.classList.add('translate-x-full');
+    }
+  }
+
+  // Add Item to Cart
+  function addToCart(title, price, imageSrc) {
+    cartCount++;
+    cartTotal += price;
+    updateCartUI();
+
+    const list = document.getElementById('cartItemList');
+    const newItem = document.createElement('div');
+    newItem.className = 'flex gap-4 items-center pb-6 border-b border-surface-container cart-item';
+    newItem.setAttribute('data-price', price);
+    newItem.innerHTML = `
+      <img src="${imageSrc}" alt="${title}" class="w-20 h-20 object-cover bg-surface-container flex-shrink-0">
+      <div class="flex-1">
+        <h4 class="font-label-lg text-label-lg text-on-surface font-semibold">${title}</h4>
+        <span class="font-body-sm text-[0.8125rem] text-on-surface-variant font-light block">Finish: Hand-Selected</span>
+        <span class="font-label-lg text-label-lg text-primary font-medium mt-1 block item-price">$${price.toLocaleString()}</span>
+      </div>
+      <button onclick="removeCartItem(this)" class="text-outline hover:text-error transition-colors p-1" title="Remove item">
+        <span class="material-symbols-outlined text-[20px]">delete</span>
+      </button>
+    `;
+    list.prepend(newItem);
+
+    // Open drawer to confirm
+    const drawer = document.getElementById('cartDrawer');
+    drawer.classList.remove('translate-x-full');
+  }
+
+  // Remove Item from Cart
+  function removeCartItem(btn) {
+    const item = btn.closest('.cart-item');
+    const price = parseInt(item.getAttribute('data-price')) || 0;
+    cartTotal = Math.max(0, cartTotal - price);
+    cartCount = Math.max(0, cartCount - 1);
+    item.remove();
+    updateCartUI();
+  }
+
+  function updateCartUI() {
+    document.getElementById('cartCounterBadge').innerText = cartCount;
+    document.getElementById('cartSubtotal').innerText = `$${cartTotal.toLocaleString()}`;
+  }
+
+  // Quick View Modal
+  let currentModalItem = { title: '', price: 0, img: '' };
+
+  function toggleQuickView(preset) {
+    const modal = document.getElementById('quickViewModal');
+    const qvImg = document.getElementById('qvImage');
+    const qvTitle = document.getElementById('qvTitle');
+    const qvPrice = document.getElementById('qvPrice');
+
+    if (preset === 'bellagio') {
+      currentModalItem = { title: 'The Bellagio King Suite', price: 4850, img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy' };
+    } else if (preset === 'ravello') {
+      currentModalItem = { title: 'Ravello Channel Bedstead', price: 3900, img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBpe9IHVOHN_AeL5WsxteAna0kp6Xp7zNZwof0uDnLvUGQ-293eCitz9nVkLYJ4h-AA-VlrRIj9kwj8Grb5JyKBpbhxlIYKivc-NPkg-Nt3V_zgryotBM8mwzhZqMtbc9MQXAsGRLVfnoLembGWvk0Ks2yjAmWQ0z6cqTe42cTF6I14gyM9S47Wi4P5h8MNyxwceV3gH4eyEbhKSD7QSu1DnzlJNxWOyRvpEQM0peCt' };
+    } else if (preset === 'monaco') {
+      currentModalItem = { title: 'Monaco Smoked Armoire', price: 6200, img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuA7tLStk6Wu7-U0_9UDrm40-c-FtkCH84lunAux1XRzKIdl6eG2RM8tABBibakYPMFYcZYiPRendUs2t4IIQMbkSPh3oIgZQWviAGwb9n_cACQT6yIX1coo7Uhe7pqdwFA9RycutxBYi5trx058tAPOi7fbeHGSw0oXyQEDNOamV74pd9ouZDD9ZNv4uFYkcsaKZgtZt9eNUmYrr5QeQSyZ9XVWeh0nW3MDp8EZ_HiF' };
+    } else {
+      currentModalItem = { title: 'Como Cantilever Nightstand', price: 1450, img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBb1hAqzs3CH_KEuev8dLjZxpxPL_4WZoMJjhRg8EqSau2YpaD0kyN39upgg7C4yzqHsdgoHszgkEFD8GMkk2JdMe7XeMt17X1eDK0vdLuDyysD6wZgisAOhXvIczQC0zk9vdIoTR5rjRMUKae5Xd8Qc1rBoibDrG-XKeEM801H_nAPoCatlLHe9YcyyYOLf6xwMHqbIIZZMcQcboz8IYBlxC68H1NshOTQM4VzeCSy' };
+    }
+
+    qvTitle.innerText = currentModalItem.title;
+    qvPrice.innerText = `$${currentModalItem.price.toLocaleString()}`;
+    qvImg.src = currentModalItem.img;
+
+    modal.classList.remove('opacity-0', 'pointer-events-none');
+  }
+
+  function closeQuickView() {
+    const modal = document.getElementById('quickViewModal');
+    modal.classList.add('opacity-0', 'pointer-events-none');
+  }
+
+  function addModalItemToCart() {
+    addToCart(currentModalItem.title, currentModalItem.price, currentModalItem.img);
+    closeQuickView();
+  }
+
+  function handleNewsletterSubmit(e) {
+    e.preventDefault();
+    document.getElementById('newsletterSuccess').classList.remove('hidden');
+    e.target.reset();
+  }
+
+  function handleCheckout() {
+    alert("Proceeding to Aura Suite Encrypted White-Glove Concierge Checkout.");
+  }
+
+  function requestSwatchModal() {
+    alert("Atelier Swatch Kit: Complimentary natural linen, bouclé, and oiled walnut timber samples dispatched upon concierge confirmation.");
+  }
+
+  function openConsultationDrawer() {
+    alert("Private Consultation: Our lead Milanese spatial architect will contact you within 24 hours.");
+  }
+</script></main><footer class="w-full bg-surface-container-low text-on-surface border-t border-outline-variant/30 mt-auto"><div class="max-w-[1600px] mx-auto px-margin-mobile md:px-margin py-space-2xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-lg lg:gap-space-xl mb-space-2xl"><div class="lg:col-span-4 flex flex-col items-start"><div class="flex items-center gap-3 mb-space-md"><img alt="Aura Suite Luxury Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCe-PH-aL6WUKN6r3r6Bkx2isHF-TBO7qa3BEwNaZJS_PPzWqBj72YsmksxlIZUsALoW2zDVbZy8OkDPVRdxYuQvtD4F89QNf9E2IqmuWRBVZvL_3jlYTEcc63rKV3Zgyiy_RSPkU3y7eD45aZRhjJwAm08Q_IFY9ZjzRzjAWXaitBP57q0Pd6sVL7szaIW_oyG6J80kRqaqFUUOrypE471_S7pELgYfH8FQ63GCzK3-A"/><span class="font-headline-sm text-headline-sm uppercase tracking-[0.16em] text-on-surface">Aura Suite</span></div><p class="font-body-md text-body-md text-on-surface-variant mb-space-lg max-w-md font-light leading-relaxed">Architectural intimacy and peerless Italian bedroom artistry. Sculpting nocturnal sanctuaries through noble materials, bespoke joinery, and serene tactile indulgence.</p><div class="flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps uppercase text-primary tracking-[0.2em]">Private Ateliers</span><p class="font-body-sm text-body-sm text-on-surface-variant">Milan • Paris • New York • Zurich</p></div></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><span class="font-label-caps text-label-caps uppercase text-on-surface tracking-[0.2em] pb-space-xs border-b border-outline-variant/30">Collections</span><ul class="flex flex-col gap-2.5 pt-space-xs"><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="beds" href="#">Bespoke Beds</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="wardrobes" href="#">Architectural Wardrobes</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="bedside-tables" href="#">Bedside Tables</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="collections" href="#">Dressing Consoles</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="collections" href="#">Natural Mattresses</a></li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><span class="font-label-caps text-label-caps uppercase text-on-surface tracking-[0.2em] pb-space-xs border-b border-outline-variant/30">Concierge &amp; Services</span><ul class="flex flex-col gap-2.5 pt-space-xs"><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="contact" href="#">White Glove Delivery</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="contact" href="#">Interior Architecture Advisory</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="contact" href="#">Material Swatches &amp; Finishes</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="about-us" href="#">Lifetime Craftsmanship Warranty</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="about-us" href="#">Maison Heritage &amp; Provenance</a></li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><span class="font-label-caps text-label-caps uppercase text-on-surface tracking-[0.2em] pb-space-xs border-b border-outline-variant/30">The Atelier Gazette</span><p class="font-body-sm text-body-sm text-on-surface-variant pt-space-xs">Receive confidential invitations to private salon previews, architectural lookbooks, and limited release bedroom suites.</p><form class="flex flex-col gap-space-xs mt-space-xs"><div class="relative flex items-center"><input class="w-full bg-surface-container border-b border-outline-variant focus:border-primary px-space-xs py-space-sm font-body-sm text-body-sm text-on-surface placeholder:italic placeholder:text-outline outline-none transition-colors" placeholder="Enter your correspondence address" type="email"/><button class="absolute right-0 text-primary hover:text-on-surface transition-colors p-1" type="button"><span class="material-symbols-outlined text-[18px]">arrow_forward</span></button></div><span class="font-label-caps text-[0.625rem] text-outline mt-1">Discretion guaranteed. Unsubscribe at your pleasure.</span></form></div></div><div class="pt-space-lg border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-wrap items-center gap-space-md text-on-surface-variant font-label-caps text-label-caps"><span class="tracking-[0.12em]">© 2025 Aura Suite Maison de Luxe. All rights reserved.</span><a class="hover:text-primary transition-colors" data-path="contact" href="#">Privacy Policy</a><a class="hover:text-primary transition-colors" data-path="contact" href="#">Terms of Bespoke Commission</a><a class="hover:text-primary transition-colors" data-path="contact" href="#">Cookie Disclosures</a></div><div class="flex items-center gap-space-md font-label-caps text-label-caps text-outline tracking-wider"><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">lock</span><span>Encrypted Luxury Checkout</span></div><div class="flex items-center gap-2"><span class="px-2 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface-variant border border-outline-variant/30">VISA</span><span class="px-2 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface-variant border border-outline-variant/30">AMEX</span><span class="px-2 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface-variant border border-outline-variant/30">WIRE</span></div></div></div></div></footer></body></html>
